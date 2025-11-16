@@ -1,0 +1,116 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: system-ui, Arial;
+}
+body {
+    background: #f4f5f8;
+}
+.wrapper {
+    display: flex;
+    height: 100vh;
+}
+.sidebar {
+    width: 300px;
+    background: #fff;
+    border-right: 1px solid #ddd;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+.side-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.side-header h2 {
+    font-size: 20px;
+    font-weight: 600;
+}
+.add-btn {
+    width: 32px;
+    height: 32px;
+    font-size: 20px;
+    border: none;
+    border-radius: 6px;
+    background: #2563eb;
+    color: white;
+    cursor: pointer;
+}
+.search-box {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+}
+.notes {
+    list-style: none;
+    flex: 1;
+    overflow-y: auto;
+}
+.notes li {
+    padding: 12px;
+    margin-bottom: 10px;
+    background: #fafafa;
+    border-radius: 8px;
+    cursor: pointer;
+    border: 1px solid transparent;
+    transition: background 0.2s;
+}
+.notes li:hover {
+    background: #f0f0f3;
+}
+.notes li.active {
+    background: #eef3ff;
+    border-color: #2563eb;
+}
+.editor {
+    flex: 1;
+    padding: 35px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+.title-input {
+    font-size: 22px;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+}
+.content-box {
+    flex: 1;
+    padding: 15px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    resize: none;
+    background: #fff;
+}
+.editor-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.delete-btn {
+    padding: 10px 14px;
+    background: #e63946;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+.save-info {
+    font-size: 14px;
+    color: #444;
+}
+@media(max-width: 850px) {
+    .wrapper {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+        border-right: none;
+        border-bottom: 1px solid #ddd;
+    }
+}
